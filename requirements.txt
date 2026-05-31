@@ -1,0 +1,28 @@
+# Core
+numpy
+pandas
+scipy
+statsmodels
+
+# Classical ML
+scikit-learn
+xgboost
+lightgbm
+catboost
+
+# Deep learning
+tensorflow
+
+# Hyperparameter optimisation
+optuna
+
+# Clustering helper (elbow / knee detection)
+kneed
+
+# I/O
+openpyxl        # read .xlsx
+pyarrow         # parquet caching
+
+# Visualisation
+matplotlib
+seaborn
